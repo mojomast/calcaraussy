@@ -1,0 +1,9 @@
+zig-out/
+.zig-cache/
+*.o
+*.a
+/calcara
+/calcaraussy
+.built
+.failed
+.DS_Store
